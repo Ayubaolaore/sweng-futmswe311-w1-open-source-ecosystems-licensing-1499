@@ -1,0 +1,8 @@
+SWENG LAB – SWE311 Open Source Software
+Lab 1.1: License Compliance Audit & SPDX Integration
+
+This project is developed for educational purposes as part of the SWE311 Open Source Software course at FUTMinna.
+
+The project uses Express, Lodash, and MySQL2. These third-party packages retain their respective copyright and license notices.
+
+This project is licensed under the Apache License, Version 2.0.

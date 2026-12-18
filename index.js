@@ -1,16 +1,25 @@
-/** SWENG LAB starter. */
+// SPDX-License-Identifier: Apache-2.0
 
-function greet(name) {
-  return `Welcome to SWENG LAB, ${name}!`;
-}
+const express = require("express");
+const _ = require("lodash");
+const mysql = require("mysql2");
 
-function main() {
-  console.log(greet("SWENG LAB"));
-  console.log("Start coding your solution here.");
-}
+const app = express();
+const PORT = 3000;
 
-module.exports = { greet };
+app.get("/", (req, res) => {
+  res.send("SWE311 Lab 1.1 - License Compliance Audit");
+});
 
-if (require.main === module) {
-  main();
-}
+app.get("/audit", (req, res) => {
+  res.json({
+    project: "SWE311 Lab 1.1",
+    dependencies: ["Express", "Lodash", "MySQL2"],
+    license: "Apache-2.0",
+    status: "License audit project created"
+  });
+});
+
+app.listen(PORT, () => {
+  console.log(`Server running at http://localhost:${PORT}`);
+});
