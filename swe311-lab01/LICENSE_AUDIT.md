@@ -42,7 +42,7 @@ File checked: `index.js`
 
 ## 5. Repository and Audit Verification
 
-Repository URL: To be added after publishing the final assignment files.
+Repository URL: https://github.com/Ayubaolaore/sweng-futmswe311-w1-open-source-ecosystems-licensing-1499
 
 Direct dependencies: Express, Lodash, MySQL2.
 
